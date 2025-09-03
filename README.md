@@ -12,9 +12,13 @@ Optimized dataset for downstream modeling by performing feature transformation, 
 3. Tech Stack
 
  The EDA using following tools and technologies:
+ 
    •  Google Colab – Main Code editor for writing python code 
+   
  Libraries :
+ 
    •  Numpy,Panda- Data reading ,cleaning,modelling
+   
    •  Matplotlib,Seaborn- visualization the data
 
 4. Data Source
